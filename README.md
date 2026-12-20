@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0709-to-lower-case) |
@@ -50,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0316-remove-duplicate-letters) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/psarika502-dot/LeetCode_Solution/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
